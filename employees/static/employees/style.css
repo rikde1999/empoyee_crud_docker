@@ -1,0 +1,92 @@
+body {
+  font-family: sans-serif;
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 0 16px;
+  background: #f5f5f5;
+  color: #222;
+}
+
+h1 {
+  color: #2c3e50;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+input, button {
+  padding: 8px;
+  font-size: 14px;
+}
+
+input[type="text"] {
+  flex: 2;
+}
+
+input[type="number"] {
+  flex: 1;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  background: #2c7be5;
+  color: white;
+}
+
+button:hover {
+  background: #1a5cb8;
+}
+
+#cancel-btn {
+  background: #999;
+}
+
+#cancel-btn:hover {
+  background: #777;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: #2c3e50;
+  color: white;
+}
+
+td button {
+  background: #e55353;
+  margin-right: 4px;
+}
+
+td button:hover {
+  background: #c53d3d;
+}
+
+td button.edit-btn {
+  background: #f0ad4e;
+}
+
+td button.edit-btn:hover {
+  background: #d9922f;
+}
+
+#error {
+  color: #c53d3d;
+  background: #fbeaea;
+  padding: 8px;
+  border-radius: 4px;
+}

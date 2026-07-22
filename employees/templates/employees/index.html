@@ -1,0 +1,31 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Employees</title>
+  <link rel="stylesheet" href="{% static 'employees/style.css' %}">
+</head>
+<body>
+  <h1>Employees</h1>
+
+  <form id="employee-form">
+    <input type="hidden" id="employee-id">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="number" id="salary" placeholder="Salary" step="0.01" min="0" required>
+    <button type="submit" id="submit-btn">Add</button>
+    <button type="button" id="cancel-btn" hidden>Cancel</button>
+  </form>
+
+  <p id="error" hidden></p>
+
+  <table>
+    <thead>
+      <tr><th>Name</th><th>Salary</th><th></th></tr>
+    </thead>
+    <tbody id="employee-rows"></tbody>
+  </table>
+
+  <script src="{% static 'employees/app.js' %}"></script>
+</body>
+</html>
